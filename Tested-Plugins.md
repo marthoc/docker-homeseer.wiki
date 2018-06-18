@@ -1,6 +1,7 @@
 The following HomeSeer plugins have been tested with docker-homeseer:
 
 ### Working
+As of 6/18/2018 these plugins have been test as being able to be installed and configured with no major errors (i.e. they look like the are fully working, not every function of each plugin has been tested, please add issues to the notes column.
 
 | Plugin|Plugin Version| HS version  |  Notes |
 |---|---|---|---|
